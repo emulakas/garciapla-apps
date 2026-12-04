@@ -1,0 +1,1 @@
+Amigo Invisible 1.0.2. Almacenamiento en WordPress y actualizaciones desde GitHub. No subir datos de grupos al repositorio.

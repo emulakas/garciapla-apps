@@ -1,0 +1,1 @@
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.confirm&&!confirm(b.dataset.confirm)){e.preventDefault();return;}if(b.dataset.copy){try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copiado';}catch{const i=b.parentElement.querySelector('input');i.focus();i.select();b.textContent='Seleccionado';}}});
