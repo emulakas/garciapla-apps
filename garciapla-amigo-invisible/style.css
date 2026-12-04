@@ -12,3 +12,19 @@
 
 /* 1.1.2 – automatic re-cover; wishlist remains accessible after the first reveal. */
 .scratch-ready.scratch-seen .scratch-wishes{display:inline-flex}.scratch-canvas[hidden]{display:none!important}
+
+/* 1.1.3 — contain intrinsic canvas size on mobile and celebrate the reveal. */
+.secret,.scratch-widget,.scratch-fallback{min-width:0;max-width:100%}
+.scratch-widget{width:100%}
+.scratch-fallback{width:100%}
+.scratch-area{display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:min(100%,460px);min-width:0;min-height:0;aspect-ratio:5/3;margin-inline:auto;box-sizing:border-box}
+.scratch-result{min-width:0;max-width:100%;padding:12px 8px;gap:7px;overflow-wrap:anywhere}
+.scratch-result h2{max-width:100%;font-size:clamp(23px,7vw,46px)}
+.scratch-canvas{position:absolute;inset:0;width:100%;height:100%;max-width:100%;min-width:0}
+.celebration-canvas{position:fixed;inset:0;display:block;width:100%;height:100%;z-index:9999;pointer-events:none}
+.scratch-done .scratch-area{animation:secret-pop .65s cubic-bezier(.2,.8,.25,1.3) both}
+.scratch-done .scratch-result h2{animation:secret-name .65s cubic-bezier(.15,.8,.3,1.25) both}
+@keyframes secret-pop{0%{transform:scale(.94);box-shadow:0 0 0 0 #ffdc8caa}50%{transform:scale(1.025);box-shadow:0 0 32px 7px #ffdc8c88}100%{transform:scale(1);box-shadow:0 13px 35px #0e05184d}}
+@keyframes secret-name{0%{opacity:.2;transform:scale(.7) translateY(8px)}100%{opacity:1;transform:scale(1) translateY(0)}}
+@media(max-width:375px){.secret{padding-inline:16px}.scratch-result h2{font-size:clamp(21px,7vw,34px)}}
+@media(prefers-reduced-motion:reduce){.scratch-done .scratch-area,.scratch-done .scratch-result h2{animation:none}}
