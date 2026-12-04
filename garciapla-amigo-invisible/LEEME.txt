@@ -1,1 +1,1 @@
-Amigo Invisible 1.1.3. Tarjeta de ancho adaptable al móvil, explosión de confeti, animación y sonido original al descubrir el nombre. Se vuelve a cubrir tras cinco segundos. Respeta las preferencias de movimiento reducido y las restricciones de audio del navegador.
+Amigo Invisible 1.1.4. Confeti mediante elementos HTML, celebración estática con movimiento reducido y sonido WAV local activado al soltar el dedo. Botón de prueba de sonido. Conserva el ocultamiento a los cinco segundos. El audio depende de los ajustes del dispositivo.
