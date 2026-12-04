@@ -1,1 +1,1 @@
-Amigo Invisible 1.1.0. Rediseño integral, panel de progreso, cuenta atrás, revelación interactiva, deseos favoritos y control privado de compras. Compatible con los grupos anteriores. No subir datos de grupos al repositorio.
+Amigo Invisible 1.1.1. Tarjeta dorada para rascar y descubrir el resultado, con alternativa accesible. Conserva todas las funciones de 1.1.0 y los grupos anteriores.
