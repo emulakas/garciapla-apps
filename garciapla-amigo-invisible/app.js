@@ -22,26 +22,35 @@ document.addEventListener('DOMContentLoaded',()=>{
   area.append(canvas);result.setAttribute('aria-hidden','true');details.open=true;widget.classList.add('scratch-ready');progress.hidden=false;access.hidden=false;progress.textContent='Desliza el dedo sobre la tarjeta dorada';
   let active=null,last=null,done=false,marks=0,timer=null,ticker=null,idle=null;
   const delay=5000;
-  const media=widget.querySelector('.scratch-audio'),sound=widget.querySelector('.scratch-sound');
-  let celebration=null,burstTimer=null,readyToReveal=false,audioAttempt=0;
-  sound.hidden=false;
-  function playCelebration(preview=false){
+  const media=widget.querySelector('.scratch-audio');
+  let celebration=null,burstTimer=null,secondTimer=null,readyToReveal=false;
+  function playCelebration(){
     if(!media)return;
-    const attempt=++audioAttempt;
     try{
       media.currentTime=0;
-      const p=media.play();
-      if(p&&typeof p.then==='function')p.then(()=>{if(attempt===audioAttempt)sound.textContent='♫ Probar sonido';}).catch(()=>{if(attempt===audioAttempt)sound.textContent='♫ Reproducir sonido';});
-    }catch(_){sound.textContent='♫ Reproducir sonido';}
+      const playback=media.play();
+      if(playback&&typeof playback.catch==='function')playback.catch(()=>{});
+    }catch(_){}
   }
-  sound.addEventListener('click',()=>playCelebration(true));
-  function stopConfetti(){clearTimeout(burstTimer);burstTimer=null;if(celebration){celebration.remove();celebration=null;}}
+  function stopConfetti(){
+    clearTimeout(burstTimer);clearTimeout(secondTimer);burstTimer=secondTimer=null;
+    if(celebration){celebration.remove();celebration=null;}
+  }
+  function addWave(layer,number){
+    const wave=document.createElement('div');wave.className='festive-wave festive-wave-'+number;
+    const label=document.createElement('span');label.className='festive-sparkle';label.textContent='✦  ✧  ✦';wave.append(label);
+    for(let i=0;i<80;i++){
+      const p=document.createElement('i');p.className='festive-piece festive-piece-'+((i+number*17)%64);wave.append(p);
+    }
+    layer.append(wave);
+  }
   function burst(){
     stopConfetti();
     const layer=document.createElement('div');layer.className='festive-burst';layer.setAttribute('aria-hidden','true');
-    const label=document.createElement('span');label.className='festive-sparkle';label.textContent='✦  ✧  ✦';layer.append(label);
-    for(let i=0;i<64;i++){const p=document.createElement('i');p.className='festive-piece festive-piece-'+i;layer.append(p);}
-    document.body.append(layer);celebration=layer;burstTimer=setTimeout(stopConfetti,2600);
+    document.body.append(layer);celebration=layer;
+    addWave(layer,1);
+    secondTimer=setTimeout(()=>{if(done&&celebration===layer)addWave(layer,2);},1000);
+    burstTimer=setTimeout(stopConfetti,3800);
   }
   function cover(){stopConfetti();readyToReveal=false;clearTimeout(timer);clearInterval(ticker);clearTimeout(idle);timer=ticker=idle=null;active=null;last=null;done=false;marks=0;paint();canvas.hidden=false;widget.classList.remove('scratch-done');result.setAttribute('aria-hidden','true');access.hidden=false;progress.textContent='Desliza el dedo para descubrirlo de nuevo';}
   function armIdle(){clearTimeout(idle);idle=setTimeout(cover,delay);}

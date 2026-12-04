@@ -1,1 +1,1 @@
-Amigo Invisible 1.1.5. Revelación más rápida al rascar el 25 % de la tarjeta y soltar el dedo, con pincel ampliado. Confeti, sonido y ocultación automática a los cinco segundos. Mantiene los grupos existentes.
+Amigo Invisible 1.1.6. Dos explosiones de confeti separadas por un segundo, sonido automático sin botón de prueba, revelación al rascar el 25 % y soltar el dedo, ocultación automática a los cinco segundos. Mantiene los grupos existentes.

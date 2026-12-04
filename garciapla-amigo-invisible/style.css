@@ -31,7 +31,7 @@
 
 /* 1.1.4 — mobile-friendly DOM confetti, no second canvas required. */
 .scratch-audio{display:none}
-.scratch-sound{display:block;margin:7px auto 0;border:1px solid #ffffff36;background:#ffffff12;color:#fff4db;box-shadow:none;font-size:12px;min-height:36px;padding:7px 13px;border-radius:20px}
+
 .festive-burst{position:fixed;inset:0;pointer-events:none;z-index:2147483646;overflow:hidden}
 .festive-piece{position:absolute;left:50%;top:45%;width:9px;height:13px;border-radius:2px;animation:festive-flight 2.2s cubic-bezier(.12,.62,.37,1) both;will-change:transform,opacity}
 .festive-sparkle{position:absolute;left:50%;top:22%;transform:translateX(-50%);white-space:nowrap;color:#ffe8a1;text-shadow:0 2px 6px #38213d;font-size:clamp(34px,10vw,64px);letter-spacing:12px;animation:festive-shine 1.8s ease both}
@@ -102,3 +102,10 @@
 .festive-piece-61{--x:-12.4vw;--y:20.7vh;--fall:55.0vh;--r:2867deg;--r2:3107deg;background:#ff935e;animation-delay:0.075s;}
 .festive-piece-62{--x:-18.2vw;--y:-37.9vh;--fall:60.0vh;--r:2914deg;--r2:3154deg;background:#ffffff;animation-delay:0.09s;}
 .festive-piece-63{--x:13.8vw;--y:-3.6vh;--fall:65.0vh;--r:2961deg;--r2:3201deg;background:#ffdc83;animation-delay:0.105s;}
+
+/* 1.1.6 — two successive, overlapping confetti waves. */
+.festive-wave{position:absolute;inset:0;pointer-events:none}
+.festive-wave-1 .festive-piece{left:36%;top:43%}
+.festive-wave-2 .festive-piece{left:64%;top:35%;width:11px;height:15px}
+.festive-wave-2 .festive-sparkle{top:29%;font-size:clamp(29px,8vw,52px)}
+@media(prefers-reduced-motion:reduce){.festive-wave-2 .festive-piece{width:9px;height:13px}}
