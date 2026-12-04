@@ -1,1 +1,1 @@
-Amigo Invisible 1.1.1. Tarjeta dorada para rascar y descubrir el resultado, con alternativa accesible. Conserva todas las funciones de 1.1.0 y los grupos anteriores.
+Amigo Invisible 1.1.2. La tarjeta vuelve a cubrirse tras cinco segundos de revelación o de inactividad parcial, o al abandonar la pestaña. Permite volver a rascar sin cambiar el sorteo. Conserva todas las funciones anteriores.
