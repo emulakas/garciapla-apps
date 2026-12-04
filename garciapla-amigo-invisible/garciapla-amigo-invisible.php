@@ -2,7 +2,7 @@
 /**
  * Plugin Name: García Pla – Amigo Invisible
  * Description: Sorteos privados, listas de deseos e invitaciones para grupos.
- * Version: 1.1.4
+ * Version: 1.1.5
  * Update URI: https://github.com/emulakas/garciapla-apps/amigo-invisible
  * Requires PHP: 7.4
  */

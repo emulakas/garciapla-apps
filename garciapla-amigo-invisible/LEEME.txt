@@ -1,1 +1,1 @@
-Amigo Invisible 1.1.4. Confeti mediante elementos HTML, celebración estática con movimiento reducido y sonido WAV local activado al soltar el dedo. Botón de prueba de sonido. Conserva el ocultamiento a los cinco segundos. El audio depende de los ajustes del dispositivo.
+Amigo Invisible 1.1.5. Revelación más rápida al rascar el 25 % de la tarjeta y soltar el dedo, con pincel ampliado. Confeti, sonido y ocultación automática a los cinco segundos. Mantiene los grupos existentes.
