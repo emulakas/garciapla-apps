@@ -1,1 +1,1 @@
-Amigo Invisible 1.0.3. Rediseño navideño, optimizado para móviles. Almacenamiento en WordPress y actualizaciones desde GitHub. No subir datos de grupos al repositorio.
+Amigo Invisible 1.1.0. Rediseño integral, panel de progreso, cuenta atrás, revelación interactiva, deseos favoritos y control privado de compras. Compatible con los grupos anteriores. No subir datos de grupos al repositorio.
